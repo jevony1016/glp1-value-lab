@@ -1,0 +1,22 @@
+{
+  "id": "S02",
+  "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+  "published_on": "2025-12-09",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025-12 agreement announcement",
+  "facts": {
+    "asset": "YP05002",
+    "stage_at_announcement": "phase1",
+    "modality": "oral small-molecule GLP-1 receptor agonist",
+    "indication": "chronic weight management",
+    "upfront_usdm": 150,
+    "milestones_cap_usdm": 1935,
+    "royalty_rate": null,
+    "territory": "worldwide",
+    "unit": "USD million",
+    "completion": "announcement says will receive; later cash-receipt evidence not read"
+  },
+  "limitations": "YaoPharma completes ongoing Phase 1. Milestone schedule and royalty tier percentages not disclosed; proposed combination studies are plans, not established efficacy.",
+  "locator": "Under the terms of the agreement paragraph",
+  "quote": "YaoPharma will complete an ongoing YP05002 Phase 1 clinical trial and grants Pfizer an exclusive license ... worldwide. YaoPharma will receive an upfront payment of $150 million."
+}

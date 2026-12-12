@@ -1,0 +1,16 @@
+{
+  "id": "S22",
+  "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947819000082/lly-20181231x10xk.htm",
+  "published_on": "2019-02-19",
+  "retrieved_at": "2026-11-15",
+  "report_period": "FY2018, October2018 arrangement",
+  "facts": {
+    "asset": "OWL833",
+    "acquisition_month": "2018-10",
+    "acquired_iprd_usdm": 50,
+    "stage": "preclinical"
+  },
+  "quote": "Counterparty: Chugai Pharmaceutical Company; Compound: OWL833, an oral non-peptidic GLP-1 receptor agonist; Acquisition Month: October 2018; Acquired IPR&D Expense: 50.0.",
+  "locator": "Note3 Acquisitions: acquired IPR&D arrangements table, Chugai row",
+  "limitations": "Supports completed arrangement/accounting expense; standalone bank receipt not provided. Only selected GLP-1 row extracted; other unrelated assets excluded."
+}

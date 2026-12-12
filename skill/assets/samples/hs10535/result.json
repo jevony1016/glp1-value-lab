@@ -1,0 +1,1205 @@
+{
+  "schema": "glp1-result-v1",
+  "engine_version": "0.2.0",
+  "case_id": "hs10535",
+  "asset": {
+    "asset_name": "HS-10535",
+    "owner": "Hansoh Pharma",
+    "as_of": "2024-12-17",
+    "stage": "preclinical",
+    "target": "GLP-1 receptor",
+    "modality": "oral_small_molecule",
+    "indication": "obesity / weight management",
+    "territory": "global_with_China_option",
+    "value_scope": "single_asset_license",
+    "valuation_region": "US",
+    "valuation_scope_note": "美国市场现金流分析；授权地域更广，不能直接把美国资产rNPV与全球首付款视为同一价值"
+  },
+  "assumption_status": "research_estimates_pending_team_review",
+  "warnings": [
+    "研究参数尚待小组最终复核；估计值与披露事实分别列示",
+    "资产现值、许可对价与企业股权价值按各自口径列示"
+  ],
+  "models": {
+    "v0": [
+      {
+        "scenario": "悲观",
+        "model": "v0",
+        "peak_sales_usdm": 1981.0349999999999,
+        "approval_probability": 0.055087778927999986,
+        "launch_years_from_asof": 8.0,
+        "operating_pv_usdm": 110.16304324991384,
+        "development_cost_pv_usdm": 75.03785196880902,
+        "buyer_development_cost_pv_usdm": 75.03785196880902,
+        "buyer_pre_license_pv_usdm": 35.12519128110482,
+        "revenue_mode": "reference_sales",
+        "valuation_region": "US",
+        "asset_rnpv_usdm": 35.12519128110482,
+        "royalty_pv_usdm": 22.03260864998277,
+        "milestone_pv_usdm": 5.139771085854842,
+        "buyer_surplus_usdm": 5.268778692165722,
+        "upfront_residual_usdm": 2.6840328531014848,
+        "upfront_budget_proxy_usdm": 2.6840328531014848,
+        "development_rows": [
+          {
+            "stage": "preclinical",
+            "year": 0.0,
+            "reach_probability": 1.0,
+            "cost_usdm": 18.0,
+            "expected_cost_usdm": 18.0,
+            "pv_usdm": 18.0,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 18.0
+          },
+          {
+            "stage": "phase1",
+            "year": 1.0,
+            "reach_probability": 0.7,
+            "cost_usdm": 24.0,
+            "expected_cost_usdm": 16.799999999999997,
+            "pv_usdm": 15.272727272727268,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 15.272727272727268
+          },
+          {
+            "stage": "phase2",
+            "year": 2.5,
+            "reach_probability": 0.364,
+            "cost_usdm": 72.0,
+            "expected_cost_usdm": 26.208,
+            "pv_usdm": 20.651526891692956,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 20.651526891692956
+          },
+          {
+            "stage": "phase3",
+            "year": 4.5,
+            "reach_probability": 0.10519599999999998,
+            "cost_usdm": 300.0,
+            "expected_cost_usdm": 31.558799999999994,
+            "pv_usdm": 20.551967189047048,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 20.551967189047048
+          },
+          {
+            "stage": "filing",
+            "year": 7.0,
+            "reach_probability": 0.06080328799999998,
+            "cost_usdm": 18.0,
+            "expected_cost_usdm": 1.0944591839999998,
+            "pv_usdm": 0.5616306153417544,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 0.5616306153417544
+          }
+        ],
+        "annual_cashflows": [
+          {
+            "year_from_asof": 8.5,
+            "net_sales_usdm": 297.15524999999997,
+            "operating_cashflow_usdm": 148.57762499999998,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 8.184811359647282,
+            "pv_usdm": 3.6405822772773426,
+            "royalty_pv_usdm": 0.7281164554554687
+          },
+          {
+            "year_from_asof": 9.5,
+            "net_sales_usdm": 582.4242899999999,
+            "operating_cashflow_usdm": 291.21214499999996,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 16.042230264908675,
+            "pv_usdm": 6.486855694057811,
+            "royalty_pv_usdm": 1.297371138811562
+          },
+          {
+            "year_from_asof": 10.5,
+            "net_sales_usdm": 951.2930069999999,
+            "operating_cashflow_usdm": 475.64650349999994,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 26.202309432684167,
+            "pv_usdm": 9.631997848752505,
+            "royalty_pv_usdm": 1.9263995697505014
+          },
+          {
+            "year_from_asof": 11.5,
+            "net_sales_usdm": 1305.1740056039996,
+            "operating_cashflow_usdm": 652.5870028019998,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 35.94956854164267,
+            "pv_usdm": 12.013728225898575,
+            "royalty_pv_usdm": 2.4027456451797153
+          },
+          {
+            "year_from_asof": 12.5,
+            "net_sales_usdm": 1553.1570666687596,
+            "operating_cashflow_usdm": 776.5785333343798,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 42.77998656455478,
+            "pv_usdm": 12.996669626199369,
+            "royalty_pv_usdm": 2.599333925239874
+          },
+          {
+            "year_from_asof": 13.5,
+            "net_sales_usdm": 1790.6987356886877,
+            "operating_cashflow_usdm": 895.3493678443439,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 49.322808039133754,
+            "pv_usdm": 13.622177790027147,
+            "royalty_pv_usdm": 2.724435558005429
+          },
+          {
+            "year_from_asof": 14.5,
+            "net_sales_usdm": 1754.884760974914,
+            "operating_cashflow_usdm": 877.442380487457,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 48.336351878351074,
+            "pv_usdm": 12.136122031115091,
+            "royalty_pv_usdm": 2.4272244062230186
+          },
+          {
+            "year_from_asof": 15.5,
+            "net_sales_usdm": 1719.7870657554156,
+            "operating_cashflow_usdm": 859.8935328777078,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 47.369624840784056,
+            "pv_usdm": 10.812181445902537,
+            "royalty_pv_usdm": 2.1624362891805076
+          },
+          {
+            "year_from_asof": 16.5,
+            "net_sales_usdm": 1601.121758218292,
+            "operating_cashflow_usdm": 800.560879109146,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 44.101120726769956,
+            "pv_usdm": 9.151037205577511,
+            "royalty_pv_usdm": 1.830207441115502
+          },
+          {
+            "year_from_asof": 17.5,
+            "net_sales_usdm": 1486.5151481563512,
+            "operating_cashflow_usdm": 743.2575740781756,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 40.94440892738011,
+            "pv_usdm": 7.723650540975467,
+            "royalty_pv_usdm": 1.5447301081950935
+          },
+          {
+            "year_from_asof": 18.5,
+            "net_sales_usdm": 1375.8523537936003,
+            "operating_cashflow_usdm": 687.9261768968001,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 37.896325151675136,
+            "pv_usdm": 6.498788788517739,
+            "royalty_pv_usdm": 1.299757757703548
+          },
+          {
+            "year_from_asof": 19.5,
+            "net_sales_usdm": 1269.0214651460974,
+            "operating_cashflow_usdm": 634.5107325730487,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 34.953786963427426,
+            "pv_usdm": 5.449251775612737,
+            "royalty_pv_usdm": 1.0898503551225474
+          }
+        ],
+        "milestone_rows": [
+          {
+            "label": "研发成功支付情景",
+            "nominal_usdm": 200,
+            "probability": 0.055087778927999986,
+            "years": 8.0,
+            "pv_usdm": 5.139771085854842
+          }
+        ]
+      },
+      {
+        "scenario": "基准",
+        "model": "v0",
+        "peak_sales_usdm": 3773.3999999999996,
+        "approval_probability": 0.055087778927999986,
+        "launch_years_from_asof": 8.0,
+        "operating_pv_usdm": 209.83436809507396,
+        "development_cost_pv_usdm": 62.53154330734087,
+        "buyer_development_cost_pv_usdm": 62.53154330734087,
+        "buyer_pre_license_pv_usdm": 147.30282478773307,
+        "revenue_mode": "reference_sales",
+        "valuation_region": "US",
+        "asset_rnpv_usdm": 147.30282478773307,
+        "royalty_pv_usdm": 41.9668736190148,
+        "milestone_pv_usdm": 5.139771085854842,
+        "buyer_surplus_usdm": 22.09542371815996,
+        "upfront_residual_usdm": 78.10075636470347,
+        "upfront_budget_proxy_usdm": 78.10075636470347,
+        "development_rows": [
+          {
+            "stage": "preclinical",
+            "year": 0.0,
+            "reach_probability": 1.0,
+            "cost_usdm": 15.0,
+            "expected_cost_usdm": 15.0,
+            "pv_usdm": 15.0,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 15.0
+          },
+          {
+            "stage": "phase1",
+            "year": 1.0,
+            "reach_probability": 0.7,
+            "cost_usdm": 20.0,
+            "expected_cost_usdm": 14.0,
+            "pv_usdm": 12.727272727272727,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 12.727272727272727
+          },
+          {
+            "stage": "phase2",
+            "year": 2.5,
+            "reach_probability": 0.364,
+            "cost_usdm": 60.0,
+            "expected_cost_usdm": 21.84,
+            "pv_usdm": 17.209605743077464,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 17.209605743077464
+          },
+          {
+            "stage": "phase3",
+            "year": 4.5,
+            "reach_probability": 0.10519599999999998,
+            "cost_usdm": 250.0,
+            "expected_cost_usdm": 26.298999999999996,
+            "pv_usdm": 17.126639324205875,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 17.126639324205875
+          },
+          {
+            "stage": "filing",
+            "year": 7.0,
+            "reach_probability": 0.06080328799999998,
+            "cost_usdm": 15.0,
+            "expected_cost_usdm": 0.9120493199999997,
+            "pv_usdm": 0.46802551278479526,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 0.46802551278479526
+          }
+        ],
+        "annual_cashflows": [
+          {
+            "year_from_asof": 8.5,
+            "net_sales_usdm": 566.0099999999999,
+            "operating_cashflow_usdm": 283.00499999999994,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 15.590116875518632,
+            "pv_usdm": 6.934442432909224,
+            "royalty_pv_usdm": 1.386888486581845
+          },
+          {
+            "year_from_asof": 9.5,
+            "net_sales_usdm": 1109.3795999999998,
+            "operating_cashflow_usdm": 554.6897999999999,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 30.55662907601652,
+            "pv_usdm": 12.35591560772916,
+            "royalty_pv_usdm": 2.471183121545832
+          },
+          {
+            "year_from_asof": 10.5,
+            "net_sales_usdm": 1811.9866799999998,
+            "operating_cashflow_usdm": 905.9933399999999,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 49.90916082416032,
+            "pv_usdm": 18.34666256905239,
+            "royalty_pv_usdm": 3.669332513810479
+          },
+          {
+            "year_from_asof": 11.5,
+            "net_sales_usdm": 2486.0457249599995,
+            "operating_cashflow_usdm": 1243.0228624799997,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 68.47536865074795,
+            "pv_usdm": 22.883291858854435,
+            "royalty_pv_usdm": 4.576658371770887
+          },
+          {
+            "year_from_asof": 12.5,
+            "net_sales_usdm": 2958.394412702399,
+            "operating_cashflow_usdm": 1479.1972063511996,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 81.48568869439006,
+            "pv_usdm": 24.755561192760705,
+            "royalty_pv_usdm": 4.951112238552141
+          },
+          {
+            "year_from_asof": 13.5,
+            "net_sales_usdm": 3410.8547346451196,
+            "operating_cashflow_usdm": 1705.4273673225598,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 93.9482057888262,
+            "pv_usdm": 25.94700531433742,
+            "royalty_pv_usdm": 5.189401062867485
+          },
+          {
+            "year_from_asof": 14.5,
+            "net_sales_usdm": 3342.637639952217,
+            "operating_cashflow_usdm": 1671.3188199761084,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 92.06924167304967,
+            "pv_usdm": 23.1164229164097,
+            "royalty_pv_usdm": 4.62328458328194
+          },
+          {
+            "year_from_asof": 15.5,
+            "net_sales_usdm": 3275.784887153173,
+            "operating_cashflow_usdm": 1637.8924435765864,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 90.22785683958868,
+            "pv_usdm": 20.594631325528646,
+            "royalty_pv_usdm": 4.1189262651057295
+          },
+          {
+            "year_from_asof": 16.5,
+            "net_sales_usdm": 3049.7557299396035,
+            "operating_cashflow_usdm": 1524.8778649698017,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 84.00213471765706,
+            "pv_usdm": 17.430547058242876,
+            "royalty_pv_usdm": 3.4861094116485756
+          },
+          {
+            "year_from_asof": 17.5,
+            "net_sales_usdm": 2831.4574250597166,
+            "operating_cashflow_usdm": 1415.7287125298583,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 77.98935033786688,
+            "pv_usdm": 14.71171531614375,
+            "royalty_pv_usdm": 2.94234306322875
+          },
+          {
+            "year_from_asof": 18.5,
+            "net_sales_usdm": 2620.671150083048,
+            "operating_cashflow_usdm": 1310.335575041524,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 72.18347647938121,
+            "pv_usdm": 12.37864531146236,
+            "royalty_pv_usdm": 2.4757290622924724
+          },
+          {
+            "year_from_asof": 19.5,
+            "net_sales_usdm": 2417.1837431354234,
+            "operating_cashflow_usdm": 1208.5918715677117,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 66.57864183509986,
+            "pv_usdm": 10.379527191643309,
+            "royalty_pv_usdm": 2.0759054383286615
+          }
+        ],
+        "milestone_rows": [
+          {
+            "label": "研发成功支付情景",
+            "nominal_usdm": 200,
+            "probability": 0.055087778927999986,
+            "years": 8.0,
+            "pv_usdm": 5.139771085854842
+          }
+        ]
+      },
+      {
+        "scenario": "乐观",
+        "model": "v0",
+        "peak_sales_usdm": 5886.504,
+        "approval_probability": 0.055087778927999986,
+        "launch_years_from_asof": 8.0,
+        "operating_pv_usdm": 327.34161422831545,
+        "development_cost_pv_usdm": 56.27838897660678,
+        "buyer_development_cost_pv_usdm": 56.27838897660678,
+        "buyer_pre_license_pv_usdm": 271.0632252517087,
+        "revenue_mode": "reference_sales",
+        "valuation_region": "US",
+        "asset_rnpv_usdm": 271.0632252517087,
+        "royalty_pv_usdm": 65.4683228456631,
+        "milestone_pv_usdm": 5.139771085854842,
+        "buyer_surplus_usdm": 40.6594837877563,
+        "upfront_residual_usdm": 159.79564753243443,
+        "upfront_budget_proxy_usdm": 159.79564753243443,
+        "development_rows": [
+          {
+            "stage": "preclinical",
+            "year": 0.0,
+            "reach_probability": 1.0,
+            "cost_usdm": 13.5,
+            "expected_cost_usdm": 13.5,
+            "pv_usdm": 13.5,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 13.5
+          },
+          {
+            "stage": "phase1",
+            "year": 1.0,
+            "reach_probability": 0.7,
+            "cost_usdm": 18.0,
+            "expected_cost_usdm": 12.6,
+            "pv_usdm": 11.454545454545453,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 11.454545454545453
+          },
+          {
+            "stage": "phase2",
+            "year": 2.5,
+            "reach_probability": 0.364,
+            "cost_usdm": 54.0,
+            "expected_cost_usdm": 19.656,
+            "pv_usdm": 15.488645168769718,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 15.488645168769718
+          },
+          {
+            "stage": "phase3",
+            "year": 4.5,
+            "reach_probability": 0.10519599999999998,
+            "cost_usdm": 225.0,
+            "expected_cost_usdm": 23.669099999999997,
+            "pv_usdm": 15.413975391785286,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 15.413975391785286
+          },
+          {
+            "stage": "filing",
+            "year": 7.0,
+            "reach_probability": 0.06080328799999998,
+            "cost_usdm": 13.5,
+            "expected_cost_usdm": 0.8208443879999998,
+            "pv_usdm": 0.4212229615063158,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 0.4212229615063158
+          }
+        ],
+        "annual_cashflows": [
+          {
+            "year_from_asof": 8.5,
+            "net_sales_usdm": 882.9756,
+            "operating_cashflow_usdm": 441.4878,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 24.32058232580907,
+            "pv_usdm": 10.817730195338392,
+            "royalty_pv_usdm": 2.1635460390676786
+          },
+          {
+            "year_from_asof": 9.5,
+            "net_sales_usdm": 1730.6321759999998,
+            "operating_cashflow_usdm": 865.3160879999999,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 47.66834135858578,
+            "pv_usdm": 19.275228348057492,
+            "royalty_pv_usdm": 3.855045669611499
+          },
+          {
+            "year_from_asof": 10.5,
+            "net_sales_usdm": 2826.6992207999997,
+            "operating_cashflow_usdm": 1413.3496103999998,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 77.8582908856901,
+            "pv_usdm": 28.62079360772173,
+            "royalty_pv_usdm": 5.724158721544347
+          },
+          {
+            "year_from_asof": 11.5,
+            "net_sales_usdm": 3878.231330937599,
+            "operating_cashflow_usdm": 1939.1156654687995,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 106.8215750951668,
+            "pv_usdm": 35.69793529981292,
+            "royalty_pv_usdm": 7.139587059962584
+          },
+          {
+            "year_from_asof": 12.5,
+            "net_sales_usdm": 4615.095283815744,
+            "operating_cashflow_usdm": 2307.547641907872,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 127.11767436324853,
+            "pv_usdm": 38.618675460706704,
+            "royalty_pv_usdm": 7.723735092141342
+          },
+          {
+            "year_from_asof": 13.5,
+            "net_sales_usdm": 5320.933386046387,
+            "operating_cashflow_usdm": 2660.4666930231933,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 146.5592010305689,
+            "pv_usdm": 40.47732829036638,
+            "royalty_pv_usdm": 8.095465658073275
+          },
+          {
+            "year_from_asof": 14.5,
+            "net_sales_usdm": 5214.5147183254585,
+            "operating_cashflow_usdm": 2607.2573591627292,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 143.6280170099575,
+            "pv_usdm": 36.06161974959913,
+            "royalty_pv_usdm": 7.212323949919827
+          },
+          {
+            "year_from_asof": 15.5,
+            "net_sales_usdm": 5110.22442395895,
+            "operating_cashflow_usdm": 2555.112211979475,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 140.75545666975836,
+            "pv_usdm": 32.127624867824686,
+            "royalty_pv_usdm": 6.425524973564938
+          },
+          {
+            "year_from_asof": 16.5,
+            "net_sales_usdm": 4757.618938705782,
+            "operating_cashflow_usdm": 2378.809469352891,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 131.043330159545,
+            "pv_usdm": 27.191653410858887,
+            "royalty_pv_usdm": 5.438330682171778
+          },
+          {
+            "year_from_asof": 17.5,
+            "net_sales_usdm": 4417.073583093158,
+            "operating_cashflow_usdm": 2208.536791546579,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 121.66338652707233,
+            "pv_usdm": 22.950275893184248,
+            "royalty_pv_usdm": 4.590055178636851
+          },
+          {
+            "year_from_asof": 18.5,
+            "net_sales_usdm": 4088.246994129556,
+            "operating_cashflow_usdm": 2044.123497064778,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 112.60622330783471,
+            "pv_usdm": 19.310686685881286,
+            "royalty_pv_usdm": 3.862137337176258
+          },
+          {
+            "year_from_asof": 19.5,
+            "net_sales_usdm": 3770.806639291261,
+            "operating_cashflow_usdm": 1885.4033196456305,
+            "approval_probability": 0.055087778927999986,
+            "expected_cashflow_usdm": 103.86268126275579,
+            "pv_usdm": 16.192062418963562,
+            "royalty_pv_usdm": 3.2384124837927124
+          }
+        ],
+        "milestone_rows": [
+          {
+            "label": "研发成功支付情景",
+            "nominal_usdm": 200,
+            "probability": 0.055087778927999986,
+            "years": 8.0,
+            "pv_usdm": 5.139771085854842
+          }
+        ]
+      }
+    ],
+    "v1": [
+      {
+        "scenario": "悲观",
+        "model": "v1",
+        "peak_sales_usdm": 1981.0349999999999,
+        "approval_probability": 0.047880093387832556,
+        "launch_years_from_asof": 8.0,
+        "operating_pv_usdm": 95.74930958076314,
+        "development_cost_pv_usdm": 68.66503724538623,
+        "buyer_development_cost_pv_usdm": 68.66503724538623,
+        "buyer_pre_license_pv_usdm": 27.08427233537691,
+        "revenue_mode": "reference_sales",
+        "valuation_region": "US",
+        "asset_rnpv_usdm": 27.08427233537691,
+        "royalty_pv_usdm": 19.14986191615263,
+        "milestone_pv_usdm": 4.467283386111026,
+        "buyer_surplus_usdm": 4.062640850306536,
+        "upfront_residual_usdm": -0.5955138171932841,
+        "upfront_budget_proxy_usdm": 0.0,
+        "development_rows": [
+          {
+            "stage": "preclinical",
+            "year": 0.0,
+            "reach_probability": 1.0,
+            "cost_usdm": 18.0,
+            "expected_cost_usdm": 18.0,
+            "pv_usdm": 18.0,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 18.0
+          },
+          {
+            "stage": "phase1",
+            "year": 1.0,
+            "reach_probability": 0.7,
+            "cost_usdm": 24.0,
+            "expected_cost_usdm": 16.799999999999997,
+            "pv_usdm": 15.272727272727268,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 15.272727272727268
+          },
+          {
+            "stage": "phase2",
+            "year": 2.5,
+            "reach_probability": 0.3176346062052506,
+            "cost_usdm": 72.0,
+            "expected_cost_usdm": 22.86969164677804,
+            "pv_usdm": 18.020987944450646,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 18.020987944450646
+          },
+          {
+            "stage": "phase3",
+            "year": 4.5,
+            "reach_probability": 0.08634973551592,
+            "cost_usdm": 300.0,
+            "expected_cost_usdm": 25.904920654776,
+            "pv_usdm": 16.870003908001053,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 16.870003908001053
+          },
+          {
+            "stage": "filing",
+            "year": 7.0,
+            "reach_probability": 0.05427373296598634,
+            "cost_usdm": 18.0,
+            "expected_cost_usdm": 0.9769271933877541,
+            "pv_usdm": 0.5013181202072654,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 0.5013181202072654
+          }
+        ],
+        "annual_cashflows": [
+          {
+            "year_from_asof": 8.5,
+            "net_sales_usdm": 297.15524999999997,
+            "operating_cashflow_usdm": 148.57762499999998,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 7.113910560342364,
+            "pv_usdm": 3.164248456085936,
+            "royalty_pv_usdm": 0.6328496912171871
+          },
+          {
+            "year_from_asof": 9.5,
+            "net_sales_usdm": 582.4242899999999,
+            "operating_cashflow_usdm": 291.21214499999996,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 13.943264698271033,
+            "pv_usdm": 5.63811543084403,
+            "royalty_pv_usdm": 1.1276230861688061
+          },
+          {
+            "year_from_asof": 10.5,
+            "net_sales_usdm": 951.2930069999999,
+            "operating_cashflow_usdm": 475.64650349999994,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 22.773999007176023,
+            "pv_usdm": 8.37174715488962,
+            "royalty_pv_usdm": 1.674349430977924
+          },
+          {
+            "year_from_asof": 11.5,
+            "net_sales_usdm": 1305.1740056039996,
+            "operating_cashflow_usdm": 652.5870028019998,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 31.245926637845496,
+            "pv_usdm": 10.441851905916868,
+            "royalty_pv_usdm": 2.088370381183374
+          },
+          {
+            "year_from_asof": 12.5,
+            "net_sales_usdm": 1553.1570666687596,
+            "operating_cashflow_usdm": 776.5785333343798,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 37.18265269903614,
+            "pv_usdm": 11.296185243673703,
+            "royalty_pv_usdm": 2.259237048734741
+          },
+          {
+            "year_from_asof": 13.5,
+            "net_sales_usdm": 1790.6987356886877,
+            "operating_cashflow_usdm": 895.3493678443439,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 42.86941134712403,
+            "pv_usdm": 11.839851913155325,
+            "royalty_pv_usdm": 2.367970382631065
+          },
+          {
+            "year_from_asof": 14.5,
+            "net_sales_usdm": 1754.884760974914,
+            "operating_cashflow_usdm": 877.442380487457,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 42.012023120181546,
+            "pv_usdm": 10.54823170444747,
+            "royalty_pv_usdm": 2.109646340889494
+          },
+          {
+            "year_from_asof": 15.5,
+            "net_sales_usdm": 1719.7870657554156,
+            "operating_cashflow_usdm": 859.8935328777078,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 41.17178265777791,
+            "pv_usdm": 9.397515518507747,
+            "royalty_pv_usdm": 1.8795031037015495
+          },
+          {
+            "year_from_asof": 16.5,
+            "net_sales_usdm": 1601.121758218292,
+            "operating_cashflow_usdm": 800.560879109146,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 38.33092965439124,
+            "pv_usdm": 7.953715407027921,
+            "royalty_pv_usdm": 1.5907430814055838
+          },
+          {
+            "year_from_asof": 17.5,
+            "net_sales_usdm": 1486.5151481563512,
+            "operating_cashflow_usdm": 743.2575740781756,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 35.587242058076924,
+            "pv_usdm": 6.713088027749881,
+            "royalty_pv_usdm": 1.3426176055499761
+          },
+          {
+            "year_from_asof": 18.5,
+            "net_sales_usdm": 1375.8523537936003,
+            "operating_cashflow_usdm": 687.9261768968001,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 32.93796959375341,
+            "pv_usdm": 5.648487199106715,
+            "royalty_pv_usdm": 1.129697439821343
+          },
+          {
+            "year_from_asof": 19.5,
+            "net_sales_usdm": 1269.0214651460974,
+            "operating_cashflow_usdm": 634.5107325730487,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 30.380433131179622,
+            "pv_usdm": 4.7362716193579315,
+            "royalty_pv_usdm": 0.9472543238715861
+          }
+        ],
+        "milestone_rows": [
+          {
+            "label": "研发成功支付情景",
+            "nominal_usdm": 200,
+            "probability": 0.047880093387832556,
+            "years": 8.0,
+            "pv_usdm": 4.467283386111026
+          }
+        ]
+      },
+      {
+        "scenario": "基准",
+        "model": "v1",
+        "peak_sales_usdm": 3773.3999999999996,
+        "approval_probability": 0.047880093387832556,
+        "launch_years_from_asof": 8.0,
+        "operating_pv_usdm": 182.37963729669173,
+        "development_cost_pv_usdm": 57.2208643711552,
+        "buyer_development_cost_pv_usdm": 57.2208643711552,
+        "buyer_pre_license_pv_usdm": 125.15877292553652,
+        "revenue_mode": "reference_sales",
+        "valuation_region": "US",
+        "asset_rnpv_usdm": 125.15877292553652,
+        "royalty_pv_usdm": 36.47592745933835,
+        "milestone_pv_usdm": 4.467283386111026,
+        "buyer_surplus_usdm": 18.773815938830477,
+        "upfront_residual_usdm": 65.44174614125667,
+        "upfront_budget_proxy_usdm": 65.44174614125667,
+        "development_rows": [
+          {
+            "stage": "preclinical",
+            "year": 0.0,
+            "reach_probability": 1.0,
+            "cost_usdm": 15.0,
+            "expected_cost_usdm": 15.0,
+            "pv_usdm": 15.0,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 15.0
+          },
+          {
+            "stage": "phase1",
+            "year": 1.0,
+            "reach_probability": 0.7,
+            "cost_usdm": 20.0,
+            "expected_cost_usdm": 14.0,
+            "pv_usdm": 12.727272727272727,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 12.727272727272727
+          },
+          {
+            "stage": "phase2",
+            "year": 2.5,
+            "reach_probability": 0.3176346062052506,
+            "cost_usdm": 60.0,
+            "expected_cost_usdm": 19.058076372315035,
+            "pv_usdm": 15.017489953708873,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 15.017489953708873
+          },
+          {
+            "stage": "phase3",
+            "year": 4.5,
+            "reach_probability": 0.08634973551592,
+            "cost_usdm": 250.0,
+            "expected_cost_usdm": 21.58743387898,
+            "pv_usdm": 14.058336590000877,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 14.058336590000877
+          },
+          {
+            "stage": "filing",
+            "year": 7.0,
+            "reach_probability": 0.05427373296598634,
+            "cost_usdm": 15.0,
+            "expected_cost_usdm": 0.814105994489795,
+            "pv_usdm": 0.41776510017272106,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 0.41776510017272106
+          }
+        ],
+        "annual_cashflows": [
+          {
+            "year_from_asof": 8.5,
+            "net_sales_usdm": 566.0099999999999,
+            "operating_cashflow_usdm": 283.00499999999994,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 13.55030582922355,
+            "pv_usdm": 6.027139916354163,
+            "royalty_pv_usdm": 1.2054279832708326
+          },
+          {
+            "year_from_asof": 9.5,
+            "net_sales_usdm": 1109.3795999999998,
+            "operating_cashflow_usdm": 554.6897999999999,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 26.558599425278157,
+            "pv_usdm": 10.73926748732196,
+            "royalty_pv_usdm": 2.1478534974643924
+          },
+          {
+            "year_from_asof": 10.5,
+            "net_sales_usdm": 1811.9866799999998,
+            "operating_cashflow_usdm": 905.9933399999999,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 43.37904572795433,
+            "pv_usdm": 15.946185056932611,
+            "royalty_pv_usdm": 3.1892370113865227
+          },
+          {
+            "year_from_asof": 11.5,
+            "net_sales_usdm": 2486.0457249599995,
+            "operating_cashflow_usdm": 1243.0228624799997,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 59.51605073875333,
+            "pv_usdm": 19.88924172555594,
+            "royalty_pv_usdm": 3.9778483451111883
+          },
+          {
+            "year_from_asof": 12.5,
+            "net_sales_usdm": 2958.394412702399,
+            "operating_cashflow_usdm": 1479.1972063511996,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 70.82410037911646,
+            "pv_usdm": 21.516543321283244,
+            "royalty_pv_usdm": 4.303308664256649
+          },
+          {
+            "year_from_asof": 13.5,
+            "net_sales_usdm": 3410.8547346451196,
+            "operating_cashflow_usdm": 1705.4273673225598,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 81.65602161356958,
+            "pv_usdm": 22.55209888220062,
+            "royalty_pv_usdm": 4.510419776440125
+          },
+          {
+            "year_from_asof": 14.5,
+            "net_sales_usdm": 3342.637639952217,
+            "operating_cashflow_usdm": 1671.3188199761084,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 80.02290118129818,
+            "pv_usdm": 20.09186991323328,
+            "royalty_pv_usdm": 4.018373982646656
+          },
+          {
+            "year_from_asof": 15.5,
+            "net_sales_usdm": 3275.784887153173,
+            "operating_cashflow_usdm": 1637.8924435765864,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 78.42244315767222,
+            "pv_usdm": 17.900029559062375,
+            "royalty_pv_usdm": 3.580005911812475
+          },
+          {
+            "year_from_asof": 16.5,
+            "net_sales_usdm": 3049.7557299396035,
+            "operating_cashflow_usdm": 1524.8778649698017,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 73.01129457979283,
+            "pv_usdm": 15.149934108624608,
+            "royalty_pv_usdm": 3.029986821724922
+          },
+          {
+            "year_from_asof": 17.5,
+            "net_sales_usdm": 2831.4574250597166,
+            "operating_cashflow_usdm": 1415.7287125298583,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 67.78522296776556,
+            "pv_usdm": 12.7868343385712,
+            "royalty_pv_usdm": 2.55736686771424
+          },
+          {
+            "year_from_asof": 18.5,
+            "net_sales_usdm": 2620.671150083048,
+            "operating_cashflow_usdm": 1310.335575041524,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 62.73898970238744,
+            "pv_usdm": 10.759023236393743,
+            "royalty_pv_usdm": 2.151804647278749
+          },
+          {
+            "year_from_asof": 19.5,
+            "net_sales_usdm": 2417.1837431354234,
+            "operating_cashflow_usdm": 1208.5918715677117,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 57.86749167843737,
+            "pv_usdm": 9.021469751157964,
+            "royalty_pv_usdm": 1.8042939502315927
+          }
+        ],
+        "milestone_rows": [
+          {
+            "label": "研发成功支付情景",
+            "nominal_usdm": 200,
+            "probability": 0.047880093387832556,
+            "years": 8.0,
+            "pv_usdm": 4.467283386111026
+          }
+        ]
+      },
+      {
+        "scenario": "乐观",
+        "model": "v1",
+        "peak_sales_usdm": 5886.504,
+        "approval_probability": 0.047880093387832556,
+        "launch_years_from_asof": 8.0,
+        "operating_pv_usdm": 284.5122341828391,
+        "development_cost_pv_usdm": 51.49877793403968,
+        "buyer_development_cost_pv_usdm": 51.49877793403968,
+        "buyer_pre_license_pv_usdm": 233.01345624879943,
+        "revenue_mode": "reference_sales",
+        "valuation_region": "US",
+        "asset_rnpv_usdm": 233.01345624879943,
+        "royalty_pv_usdm": 56.902446836567826,
+        "milestone_pv_usdm": 4.467283386111026,
+        "buyer_surplus_usdm": 34.952018437319914,
+        "upfront_residual_usdm": 136.69170758880065,
+        "upfront_budget_proxy_usdm": 136.69170758880065,
+        "development_rows": [
+          {
+            "stage": "preclinical",
+            "year": 0.0,
+            "reach_probability": 1.0,
+            "cost_usdm": 13.5,
+            "expected_cost_usdm": 13.5,
+            "pv_usdm": 13.5,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 13.5
+          },
+          {
+            "stage": "phase1",
+            "year": 1.0,
+            "reach_probability": 0.7,
+            "cost_usdm": 18.0,
+            "expected_cost_usdm": 12.6,
+            "pv_usdm": 11.454545454545453,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 11.454545454545453
+          },
+          {
+            "stage": "phase2",
+            "year": 2.5,
+            "reach_probability": 0.3176346062052506,
+            "cost_usdm": 54.0,
+            "expected_cost_usdm": 17.15226873508353,
+            "pv_usdm": 13.515740958337984,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 13.515740958337984
+          },
+          {
+            "stage": "phase3",
+            "year": 4.5,
+            "reach_probability": 0.08634973551592,
+            "cost_usdm": 225.0,
+            "expected_cost_usdm": 19.428690491082,
+            "pv_usdm": 12.65250293100079,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 12.65250293100079
+          },
+          {
+            "stage": "filing",
+            "year": 7.0,
+            "reach_probability": 0.05427373296598634,
+            "cost_usdm": 13.5,
+            "expected_cost_usdm": 0.7326953950408156,
+            "pv_usdm": 0.375988590155449,
+            "buyer_cost_fraction": 1.0,
+            "buyer_cost_pv_usdm": 0.375988590155449
+          }
+        ],
+        "annual_cashflows": [
+          {
+            "year_from_asof": 8.5,
+            "net_sales_usdm": 882.9756,
+            "operating_cashflow_usdm": 441.4878,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 21.13847709358874,
+            "pv_usdm": 9.402338269512494,
+            "royalty_pv_usdm": 1.8804676539024991
+          },
+          {
+            "year_from_asof": 9.5,
+            "net_sales_usdm": 1730.6321759999998,
+            "operating_cashflow_usdm": 865.3160879999999,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 41.43141510343393,
+            "pv_usdm": 16.75325728022226,
+            "royalty_pv_usdm": 3.3506514560444525
+          },
+          {
+            "year_from_asof": 10.5,
+            "net_sales_usdm": 2826.6992207999997,
+            "operating_cashflow_usdm": 1413.3496103999998,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 67.67131133560875,
+            "pv_usdm": 24.876048688814873,
+            "royalty_pv_usdm": 4.975209737762976
+          },
+          {
+            "year_from_asof": 11.5,
+            "net_sales_usdm": 3878.231330937599,
+            "operating_cashflow_usdm": 1939.1156654687995,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 92.8450391524552,
+            "pv_usdm": 31.02721709186727,
+            "royalty_pv_usdm": 6.205443418373454
+          },
+          {
+            "year_from_asof": 12.5,
+            "net_sales_usdm": 4615.095283815744,
+            "operating_cashflow_usdm": 2307.547641907872,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 110.4855965914217,
+            "pv_usdm": 33.56580758120187,
+            "royalty_pv_usdm": 6.713161516240374
+          },
+          {
+            "year_from_asof": 13.5,
+            "net_sales_usdm": 5320.933386046387,
+            "operating_cashflow_usdm": 2660.4666930231933,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 127.38339371716854,
+            "pv_usdm": 35.18127425623297,
+            "royalty_pv_usdm": 7.036254851246594
+          },
+          {
+            "year_from_asof": 14.5,
+            "net_sales_usdm": 5214.5147183254585,
+            "operating_cashflow_usdm": 2607.2573591627292,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 124.83572584282517,
+            "pv_usdm": 31.343317064643916,
+            "royalty_pv_usdm": 6.268663412928783
+          },
+          {
+            "year_from_asof": 15.5,
+            "net_sales_usdm": 5110.22442395895,
+            "operating_cashflow_usdm": 2555.112211979475,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 122.33901132596867,
+            "pv_usdm": 27.924046112137308,
+            "royalty_pv_usdm": 5.584809222427462
+          },
+          {
+            "year_from_asof": 16.5,
+            "net_sales_usdm": 4757.618938705782,
+            "operating_cashflow_usdm": 2378.809469352891,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 113.89761954447683,
+            "pv_usdm": 23.63389720945439,
+            "royalty_pv_usdm": 4.726779441890878
+          },
+          {
+            "year_from_asof": 17.5,
+            "net_sales_usdm": 4417.073583093158,
+            "operating_cashflow_usdm": 2208.536791546579,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 105.74494782971429,
+            "pv_usdm": 19.947461568171075,
+            "royalty_pv_usdm": 3.989492313634215
+          },
+          {
+            "year_from_asof": 18.5,
+            "net_sales_usdm": 4088.246994129556,
+            "operating_cashflow_usdm": 2044.123497064778,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 97.87282393572444,
+            "pv_usdm": 16.784076248774245,
+            "royalty_pv_usdm": 3.3568152497548494
+          },
+          {
+            "year_from_asof": 19.5,
+            "net_sales_usdm": 3770.806639291261,
+            "operating_cashflow_usdm": 1885.4033196456305,
+            "approval_probability": 0.047880093387832556,
+            "expected_cashflow_usdm": 90.27328701836231,
+            "pv_usdm": 14.073492811806426,
+            "royalty_pv_usdm": 2.814698562361285
+          }
+        ],
+        "milestone_rows": [
+          {
+            "label": "研发成功支付情景",
+            "nominal_usdm": 200,
+            "probability": 0.047880093387832556,
+            "years": 8.0,
+            "pv_usdm": 4.467283386111026
+          }
+        ]
+      }
+    ]
+  },
+  "sensitivity": {
+    "metric": "single_asset_rnpv_usdm",
+    "price_factors": [
+      0.8,
+      1,
+      1.2
+    ],
+    "share_factors": [
+      0.8,
+      1,
+      1.2
+    ],
+    "matrix": [
+      [
+        59.50210349872751,
+        88.6828454661982,
+        117.86358743366883
+      ],
+      [
+        88.6828454661982,
+        125.15877292553652,
+        161.6347003848748
+      ],
+      [
+        117.86358743366883,
+        161.6347003848748,
+        205.40581333608083
+      ]
+    ]
+  },
+  "input_source_ids": [
+    "S08",
+    "S12",
+    "S13"
+  ],
+  "input_hash": "e109d266d3ee52802f9856caff0f53555ee9cd709b4941433c58cf812d4b18b6"
+}

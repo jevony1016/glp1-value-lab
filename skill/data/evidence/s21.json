@@ -1,0 +1,20 @@
+{
+  "id": "S21",
+  "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm",
+  "published_on": "2026-02-19",
+  "retrieved_at": "2026-11-15",
+  "report_period": "FY2025, September2025 closing / October2025 payment",
+  "facts": {
+    "asset": "SYH2086",
+    "alias": "MGL-2086",
+    "closed": "2025-09",
+    "paid": "2025-10",
+    "upfront_usdm": 120,
+    "milestones_cap_usdm": 2000,
+    "royalties": "mid-single-digit to low-double-digit",
+    "event_type": "license_closed_and_paid"
+  },
+  "quote": "The transaction closed in September 2025. We paid CSPC an upfront payment of $120.0 million in October 2025.",
+  "locator": "Business: CSPC License (MGL-2086), printed page12",
+  "limitations": "Actual payment/closing evidence is later than target cutoff, used only to check outcome. Detailed royalties not input to July2025 prediction."
+}

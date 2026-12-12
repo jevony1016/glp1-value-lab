@@ -1,0 +1,16 @@
+{
+  "id": "S11",
+  "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-lowers-price-zepboundr-tirzepatide-single-dose-vials",
+  "published_on": "2025-12-01",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025-12 US direct self-pay offer",
+  "facts": {
+    "monthly_2_5mg_usd": 299,
+    "monthly_5mg_usd": 399,
+    "monthly_other_doses_program_usd": 449,
+    "previous_monthly_5mg_usd": 499
+  },
+  "limitations": "Prices conditional on self-pay program; not direct net revenue. Available before 8 Dec 2025 YP05002 assessment, not March 2025 UBT251 assessment.",
+  "locator": "Self Pay Journey Program price table dated1Dec2025",
+  "quote": "The 5 mg dose will be available at $399 per month. All other approved doses are $449 per month for patients in the Zepbound Self Pay Journey Program."
+}

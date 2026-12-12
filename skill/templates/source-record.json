@@ -1,0 +1,16 @@
+{
+  "id": "NEW01",
+  "organization": "公开机构名称",
+  "title": "原始资料题名",
+  "url": "https://clinicaltrials.gov/study/NCT00000000",
+  "published_on": "2025-01-01",
+  "retrieved_at": "2026-11-15",
+  "access": "public",
+  "read_status": "unverified",
+  "report_period": "填写实际报告期 / 历史版本",
+  "locator": "原始页码 / 表名 / 段落",
+  "facts": {},
+  "limitation": "来源未核验。删除示例URL后填写真实原始来源，不执行示例为实际证据。",
+  "snapshot_path": "evidence/new01.json",
+  "snapshot_sha256": "填入实际文件SHA-256"
+}

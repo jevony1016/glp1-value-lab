@@ -1,0 +1,16 @@
+{
+  "id": "S17",
+  "url": "https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Reports-Solid-Full-Year-2025-Results-And-Reaffirms-2026-Guidance/default.aspx",
+  "published_on": "2026-02-03",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025 Q4 / FY2025",
+  "facts": {
+    "yp05002_upfront_received_usdm": 150,
+    "yp05002_milestones_cap_usdm": 1935,
+    "asset": "YP05002",
+    "event_type": "upfront_received"
+  },
+  "limitations": "Corporate Developments states YaoPharma received150million upfront; outcome evidence only. Must not be used in pre8Dec2025 input.",
+  "locator": "Corporate Developments, December2025 YaoPharma agreement row",
+  "quote": "YaoPharma received an upfront payment of $150 million and is eligible to receive milestone payments ... up to $1.935 billion."
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "series": "Zepbound_US",
+    "quarter": 1,
+    "period": "2024Q1",
+    "sales_usdm": 517.4,
+    "source_id": "S06",
+    "published_on": "2024-04-30"
+  },
+  {
+    "series": "Zepbound_US",
+    "quarter": 2,
+    "period": "2024Q2",
+    "sales_usdm": 1243.2,
+    "source_id": "S07",
+    "published_on": "2024-08-08"
+  },
+  {
+    "series": "Zepbound_US",
+    "quarter": 3,
+    "period": "2024Q3",
+    "sales_usdm": 1257.8,
+    "source_id": "S08",
+    "published_on": "2024-10-30"
+  },
+  {
+    "series": "Zepbound_US",
+    "quarter": 4,
+    "period": "2024Q4",
+    "sales_usdm": 1907.2,
+    "source_id": "S09",
+    "published_on": "2025-02-06"
+  },
+  {
+    "series": "Mounjaro_global",
+    "quarter": 1,
+    "period": "2024Q1",
+    "sales_usdm": 1806.5,
+    "source_id": "S06",
+    "published_on": "2024-04-30"
+  },
+  {
+    "series": "Mounjaro_global",
+    "quarter": 2,
+    "period": "2024Q2",
+    "sales_usdm": 3090.8,
+    "source_id": "S07",
+    "published_on": "2024-08-08"
+  },
+  {
+    "series": "Mounjaro_global",
+    "quarter": 3,
+    "period": "2024Q3",
+    "sales_usdm": 3112.7,
+    "source_id": "S08",
+    "published_on": "2024-10-30"
+  },
+  {
+    "series": "Mounjaro_global",
+    "quarter": 4,
+    "period": "2024Q4",
+    "sales_usdm": 3530.1,
+    "source_id": "S09",
+    "published_on": "2025-02-06"
+  },
+  {
+    "series": "Trulicity_global",
+    "quarter": 1,
+    "period": "2024Q1",
+    "sales_usdm": 1456.3,
+    "source_id": "S06",
+    "published_on": "2024-04-30"
+  },
+  {
+    "series": "Trulicity_global",
+    "quarter": 2,
+    "period": "2024Q2",
+    "sales_usdm": 1245.6,
+    "source_id": "S07",
+    "published_on": "2024-08-08"
+  },
+  {
+    "series": "Trulicity_global",
+    "quarter": 3,
+    "period": "2024Q3",
+    "sales_usdm": 1301.4,
+    "source_id": "S08",
+    "published_on": "2024-10-30"
+  },
+  {
+    "series": "Trulicity_global",
+    "quarter": 4,
+    "period": "2024Q4",
+    "sales_usdm": 1250.2,
+    "source_id": "S09",
+    "published_on": "2025-02-06"
+  }
+]

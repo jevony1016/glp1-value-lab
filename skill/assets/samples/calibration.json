@@ -1,0 +1,441 @@
+{
+  "schema": "glp1-calibration-v1",
+  "version": "0.2",
+  "created_on": "2026-11-15",
+  "sales": {
+    "task": "quarterly_sales_parameter_calibration",
+    "training_period": "2024Q1–Q3",
+    "holdout_period": "2024Q4",
+    "training_observations": 9,
+    "holdout_observations": 3,
+    "case_count": 3,
+    "protocol": "Separate series, fixed linear time trend, +/-50% guardrail; outcomes never used for fitting",
+    "cases": [
+      {
+        "series": "Mounjaro_global",
+        "training_n": 3,
+        "holdout_n": 1,
+        "target_period": "2024Q4",
+        "model": {
+          "intercept": 1363.8000000000002,
+          "slope": 653.0999999999999,
+          "training_hash": "26b26f3fe30f4434d25fcf617510d61b32c9de9af27f223ab1a67ba74d3fa58d",
+          "training_source_ids": [
+            "S06",
+            "S07",
+            "S08"
+          ],
+          "maximum_input_date": "2024-10-30",
+          "prediction_usdm": 3976.2,
+          "last_observation_baseline_usdm": 3112.7
+        },
+        "holdout_source_id": "S09",
+        "scores": {
+          "v0_last_observation": {
+            "predicted_usdm": 3112.7,
+            "actual_usdm": 3530.1,
+            "absolute_error_usdm": 417.4000000000001,
+            "relative_error": 0.11824027647941987
+          },
+          "v1_linear_trend": {
+            "predicted_usdm": 3976.2,
+            "actual_usdm": 3530.1,
+            "absolute_error_usdm": 446.0999999999999,
+            "relative_error": 0.12637035778023284
+          }
+        }
+      },
+      {
+        "series": "Trulicity_global",
+        "training_n": 3,
+        "holdout_n": 1,
+        "target_period": "2024Q4",
+        "model": {
+          "intercept": 1489.3333333333333,
+          "slope": -77.44999999999993,
+          "training_hash": "2903424aacfb7187240733f6b03f06732cbf2d9e2ee01e5ef7f69823288e9a9c",
+          "training_source_ids": [
+            "S06",
+            "S07",
+            "S08"
+          ],
+          "maximum_input_date": "2024-10-30",
+          "prediction_usdm": 1179.5333333333335,
+          "last_observation_baseline_usdm": 1301.4
+        },
+        "holdout_source_id": "S09",
+        "scores": {
+          "v0_last_observation": {
+            "predicted_usdm": 1301.4,
+            "actual_usdm": 1250.2,
+            "absolute_error_usdm": 51.200000000000045,
+            "relative_error": 0.04095344744840829
+          },
+          "v1_linear_trend": {
+            "predicted_usdm": 1179.5333333333335,
+            "actual_usdm": 1250.2,
+            "absolute_error_usdm": 70.66666666666652,
+            "relative_error": 0.05652428944702169
+          }
+        }
+      },
+      {
+        "series": "Zepbound_US",
+        "training_n": 3,
+        "holdout_n": 1,
+        "target_period": "2024Q4",
+        "model": {
+          "intercept": 265.73333333333335,
+          "slope": 370.2,
+          "training_hash": "98c59cf03e80bf9247388ecbc9e08b99737d050a5bcbb2016c15e6f4d56e0814",
+          "training_source_ids": [
+            "S06",
+            "S07",
+            "S08"
+          ],
+          "maximum_input_date": "2024-10-30",
+          "prediction_usdm": 1746.5333333333333,
+          "last_observation_baseline_usdm": 1257.8
+        },
+        "holdout_source_id": "S09",
+        "scores": {
+          "v0_last_observation": {
+            "predicted_usdm": 1257.8,
+            "actual_usdm": 1907.2,
+            "absolute_error_usdm": 649.4000000000001,
+            "relative_error": 0.34049916107382555
+          },
+          "v1_linear_trend": {
+            "predicted_usdm": 1746.5333333333333,
+            "actual_usdm": 1907.2,
+            "absolute_error_usdm": 160.66666666666674,
+            "relative_error": 0.0842421700223714
+          }
+        }
+      }
+    ],
+    "mape": {
+      "v0_last_observation": 0.16656429500055123,
+      "v1_linear_trend": 0.08904560574987531
+    },
+    "interpretation": "销售预测验证是商业参数校准证据，不是3个技术资产估值回测；模型为事后制定的回顾检验，不声称在2024年实际预测。"
+  },
+  "licensing": {
+    "task": "oral_glp1_licensing_upfront_reference",
+    "model": {
+      "training_ids": [
+        "owl833",
+        "hs10535"
+      ],
+      "training_source_ids": [
+        "S04",
+        "S01"
+      ],
+      "training_n": 2,
+      "cutoff": "2025-12-08",
+      "training_hash": "5783e2e3527559cc7f8e9f52c4935d26364efc01ddf61778bc564c8690e1e619",
+      "intercept_log_usdm": 3.9120230054281455,
+      "annual_log_slope": 0.1295361961336424,
+      "predicted_upfront_usdm": 127.07208803511041,
+      "baseline_upfront_usdm": 112,
+      "holdout_id": "yp05002",
+      "holdout_n": 1
+    },
+    "actual_upfront_usdm": 150,
+    "outcome_source_id": "S17",
+    "scores": {
+      "v0_last_deal": {
+        "estimate_usdm": 112,
+        "absolute_error_usdm": 38,
+        "relative_error": 0.25333333333333335
+      },
+      "v1_dated_log_trend": {
+        "estimate_usdm": 127.07208803511041,
+        "absolute_error_usdm": 22.92791196488959,
+        "relative_error": 0.15285274643259725
+      }
+    },
+    "reference_range_usdm": [
+      82.59685722282177,
+      177.90092324915457
+    ],
+    "range_definition": "研究筛选区间：参考点估计×0.65至×1.40；非统计置信区间，非由实际首付拟合。",
+    "comparability": "口服非肽/小分子、全球许可为初筛。OWL833为2018糖尿病，HS-10535为2024临床前且中国有条件选项；只训练时间趋势，未足量控制适应症、阶段、地域、价格环境。",
+    "interpretation": "2个训练交易、1个时间留出交易；不能由单例误差推广到全部GLP-1项目，更不能据此宣布满足课程3案例要求。"
+  },
+  "probabilities": {
+    "source_id": "S12",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf",
+    "locator": "Published PDF p7 Figure2 Endocrine / All indications",
+    "prior_strength": 100,
+    "all_indications": [
+      0.52,
+      0.289,
+      0.578,
+      0.906
+    ],
+    "endocrine_raw": [
+      0.433,
+      0.266,
+      0.662,
+      0.863
+    ],
+    "endocrine_n": [
+      319,
+      293,
+      151,
+      124
+    ],
+    "regularized_endocrine": [
+      0.453763723150358,
+      0.27185241730279897,
+      0.6285338645418327,
+      0.8821964285714287
+    ],
+    "all_indications_cumulative": 0.07869682704,
+    "endocrine_cumulative": 0.06580188246799999,
+    "regularized_cumulative": 0.06840013341118938,
+    "formula": "(n×疾病领域公布转化率 + 100×全适应症转化率)/(n+100)",
+    "interpretation": "利用公开疾病领域统计进行正则化先验校准。公布率已四舍五入，非原始逐项目训练；内分泌领域也不是GLP-1专项成功率。"
+  },
+  "input_hashes": {
+    "sales": "d799768c7dbeedc1d79cadbc2557c2c6a198dc77842aca33ee3c7bd396d34ef6",
+    "deals": "4bb094d49f844d6ac515b58e6c511e2d4d519654ebe001304e67e90246657962",
+    "probabilities": "423a1bd57bdd2ed49e97abc3df8e5e56dd236367c8cdf5f407188a4a114fef63"
+  },
+  "asset_backtest": {
+    "schema": "glp1-asset-backtest-v1",
+    "version": "0.2",
+    "replay_date": "2026-11-15",
+    "target": "3历史单资产口服GLP-1全球许可首付预估；非销售验证",
+    "protocol": "逐时点扩展训练窗，目标前一日截止，先写预测冻结文件再读取付款结果；模型规则2026年制定。",
+    "asset_case_count": 3,
+    "data_and_metric_passed": 3,
+    "independent_blind_cases": 0,
+    "team_approved_cases": 0,
+    "cases": [
+      {
+        "case_id": "hs10535",
+        "asset": "HS10535",
+        "contract_rights": "global_with_China_option",
+        "target_modality": "oral_small_molecule",
+        "target_indication": "weight_management",
+        "target_date": "2024-12-18",
+        "information_cutoff": "2024-12-17",
+        "forecast": {
+          "training_ids": [
+            "owl833"
+          ],
+          "training_source_ids": [
+            "S04"
+          ],
+          "training_n": 1,
+          "training_latest_date": "2018-09-27",
+          "training_hash": "f84d0053353d2267c15e894995a19735f5d5dbd73b6e0b486cb86bfd397a276e",
+          "target_date": "2024-12-18",
+          "metric": "single_asset_license_gross_upfront",
+          "currency": "USD",
+          "unit": "million",
+          "baseline_usdm": 50,
+          "prediction_usdm": 50,
+          "annual_log_slope": 0.0,
+          "model": "last_comparable_sparse_window",
+          "research_range_usdm": [
+            32.5,
+            70.0
+          ],
+          "range_definition": "固定研究范围系数0.65–1.40，非置信区间/合同全价值"
+        },
+        "prediction_hash": "addad500c89b91629110cac38c547a558a070ade8530b83b22350fc95cfdfc51",
+        "scope": "该单资产全球许可首付（税前名义美元）；非完整合同现值或资产rNPV",
+        "protocol_status": "historical_replay_rules_defined_2026_not_prospective_blind",
+        "actual_gross_upfront_usdm": 112,
+        "completion_source_id": "S19",
+        "completion_source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+        "completion_publication": "2026-02-24",
+        "completion_evidence": {
+          "asset": "HS-10535",
+          "closed": "2024-12",
+          "paid": "2025-02",
+          "upfront_usdm": 112,
+          "development_milestones_cap_usdm": 115,
+          "regulatory_milestones_cap_usdm": 315,
+          "sales_milestones_cap_usdm": 1470,
+          "royalties": "high-single-digit to low-double-digit",
+          "territory_detail": "global; mainlandChina/HongKong/Macau options subject to conditions",
+          "event_type": "license_closed_and_paid"
+        },
+        "scores": {
+          "v0_last_comparable": {
+            "prediction_usdm": 50,
+            "actual_gross_upfront_usdm": 112,
+            "absolute_error_usdm": 62,
+            "relative_error": 0.5535714285714286
+          },
+          "v1_dated_market": {
+            "prediction_usdm": 50,
+            "actual_gross_upfront_usdm": 112,
+            "absolute_error_usdm": 62,
+            "relative_error": 0.5535714285714286
+          }
+        },
+        "actual_inside_research_range": false,
+        "data_and_metric_checks_passed": true,
+        "issues": [],
+        "team_review_status": "pending",
+        "teacher_acceptance_status": "license_upfront_scope_to_confirm"
+      },
+      {
+        "case_id": "syh2086",
+        "asset": "SYH2086",
+        "contract_rights": "worldwide_with_China_other_program_conditions",
+        "target_modality": "oral_small_molecule",
+        "target_indication": "MASH_combination",
+        "target_date": "2025-07-30",
+        "information_cutoff": "2025-07-29",
+        "forecast": {
+          "training_ids": [
+            "owl833",
+            "hs10535"
+          ],
+          "training_source_ids": [
+            "S04",
+            "S01"
+          ],
+          "training_n": 2,
+          "training_latest_date": "2024-12-18",
+          "training_hash": "5783e2e3527559cc7f8e9f52c4935d26364efc01ddf61778bc564c8690e1e619",
+          "target_date": "2025-07-30",
+          "metric": "single_asset_license_gross_upfront",
+          "currency": "USD",
+          "unit": "million",
+          "baseline_usdm": 112,
+          "prediction_usdm": 121.26044194475222,
+          "annual_log_slope": 0.1295361961336424,
+          "model": "dated_log_trend",
+          "research_range_usdm": [
+            78.81928726408894,
+            169.7646187226531
+          ],
+          "range_definition": "固定研究范围系数0.65–1.40，非置信区间/合同全价值"
+        },
+        "prediction_hash": "487b3174fdd81a8acdd589dd257b0e22b5d696d9d9130452f07c0edfb4c07151",
+        "scope": "该单资产全球许可首付（税前名义美元）；非完整合同现值或资产rNPV",
+        "protocol_status": "historical_replay_rules_defined_2026_not_prospective_blind",
+        "actual_gross_upfront_usdm": 120,
+        "completion_source_id": "S21",
+        "completion_source_url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm",
+        "completion_publication": "2026-02-19",
+        "completion_evidence": {
+          "asset": "SYH2086",
+          "alias": "MGL-2086",
+          "closed": "2025-09",
+          "paid": "2025-10",
+          "upfront_usdm": 120,
+          "milestones_cap_usdm": 2000,
+          "royalties": "mid-single-digit to low-double-digit",
+          "event_type": "license_closed_and_paid"
+        },
+        "scores": {
+          "v0_last_comparable": {
+            "prediction_usdm": 112,
+            "actual_gross_upfront_usdm": 120,
+            "absolute_error_usdm": 8,
+            "relative_error": 0.06666666666666667
+          },
+          "v1_dated_market": {
+            "prediction_usdm": 121.26044194475222,
+            "actual_gross_upfront_usdm": 120,
+            "absolute_error_usdm": 1.2604419447522162,
+            "relative_error": 0.010503682872935134
+          }
+        },
+        "actual_inside_research_range": true,
+        "data_and_metric_checks_passed": true,
+        "issues": [],
+        "team_review_status": "pending",
+        "teacher_acceptance_status": "license_upfront_scope_to_confirm"
+      },
+      {
+        "case_id": "yp05002",
+        "asset": "YP05002",
+        "contract_rights": "worldwide",
+        "target_modality": "oral_small_molecule",
+        "target_indication": "weight_management",
+        "target_date": "2025-12-09",
+        "information_cutoff": "2025-12-08",
+        "forecast": {
+          "training_ids": [
+            "owl833",
+            "hs10535",
+            "syh2086"
+          ],
+          "training_source_ids": [
+            "S04",
+            "S01",
+            "S20"
+          ],
+          "training_n": 3,
+          "training_latest_date": "2025-07-30",
+          "training_hash": "bb885cded5f40dd321611f503940d897510e1a74148be1fd706a3e5b81e680db",
+          "target_date": "2025-12-09",
+          "metric": "single_asset_license_gross_upfront",
+          "currency": "USD",
+          "unit": "million",
+          "baseline_usdm": 120,
+          "prediction_usdm": 126.30408867131825,
+          "annual_log_slope": 0.12862980258142653,
+          "model": "dated_log_trend",
+          "research_range_usdm": [
+            82.09765763635687,
+            176.82572413984553
+          ],
+          "range_definition": "固定研究范围系数0.65–1.40，非置信区间/合同全价值"
+        },
+        "prediction_hash": "facccd63120198b61d36719fbfce10a0352dfd36af95cee471284a16e262eba2",
+        "scope": "该单资产全球许可首付（税前名义美元）；非完整合同现值或资产rNPV",
+        "protocol_status": "historical_replay_rules_defined_2026_not_prospective_blind",
+        "actual_gross_upfront_usdm": 150,
+        "completion_source_id": "S17",
+        "completion_source_url": "https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Reports-Solid-Full-Year-2025-Results-And-Reaffirms-2026-Guidance/default.aspx",
+        "completion_publication": "2026-02-03",
+        "completion_evidence": {
+          "yp05002_upfront_received_usdm": 150,
+          "yp05002_milestones_cap_usdm": 1935,
+          "asset": "YP05002",
+          "event_type": "upfront_received"
+        },
+        "scores": {
+          "v0_last_comparable": {
+            "prediction_usdm": 120,
+            "actual_gross_upfront_usdm": 150,
+            "absolute_error_usdm": 30,
+            "relative_error": 0.2
+          },
+          "v1_dated_market": {
+            "prediction_usdm": 126.30408867131825,
+            "actual_gross_upfront_usdm": 150,
+            "absolute_error_usdm": 23.695911328681746,
+            "relative_error": 0.15797274219121163
+          }
+        },
+        "actual_inside_research_range": true,
+        "data_and_metric_checks_passed": true,
+        "issues": [],
+        "team_review_status": "pending",
+        "teacher_acceptance_status": "license_upfront_scope_to_confirm"
+      }
+    ],
+    "mape": {
+      "v0_last_comparable": 0.27341269841269844,
+      "v1_dated_market": 0.24068261787852513
+    },
+    "boundaries": [
+      "首付是许可价格的一个确定组成，不代表总技术资产价值或全合同现值",
+      "均为全球单资产口服GLP-1，但阶段/适应症/中国选项/年代不相同，未建足量多因子调整",
+      "首例只有1个历史可比，无可识别时间斜率，升级版保持基线不虚报改善",
+      "模型规则是在2026年看到公开历史后制定，时间过滤不等于真正盲测",
+      "是否接受BD许可首付作为课程3历史资产案例回测的作价口径需与老师确认；团队核验签署尚未完成"
+    ]
+  }
+}

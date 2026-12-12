@@ -1,0 +1,22 @@
+{
+  "id": "S04",
+  "url": "https://www.chugai-pharm.co.jp/english/news/detail/20180927080000_551.html",
+  "published_on": "2018-09-27",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2018-09 agreement announcement",
+  "facts": {
+    "asset": "OWL833",
+    "stage_at_announcement": "Phase 1-ready",
+    "modality": "oral non-peptidic GLP-1 receptor agonist",
+    "indication": "type 2 diabetes",
+    "upfront_usdm": 50,
+    "milestones_cap_usdm": null,
+    "royalty_rate": null,
+    "territory": "worldwide",
+    "unit": "USD million",
+    "completion": "subject to potential competition authority clearances and customary closing conditions"
+  },
+  "limitations": "Older diabetes-focused agreement, not a homogeneous obesity comparable; do not add later efficacy/approval results to 2018 information. Milestone and royalty amounts unknown.",
+  "locator": "Under the terms of the agreement",
+  "quote": "Chugai will receive an upfront payment of $50 million ... This transaction is subject to potential competition authority clearances and other customary closing conditions."
+}

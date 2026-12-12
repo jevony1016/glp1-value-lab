@@ -1,0 +1,65 @@
+[
+  {
+    "case_id": "owl833",
+    "source_id": "S04",
+    "date": "2018-09-27",
+    "modality": "oral_small_molecule",
+    "target": "GLP-1",
+    "territory": "worldwide",
+    "upfront_usdm": 50,
+    "indication_at_signing": "type2_diabetes"
+  },
+  {
+    "case_id": "hs10535",
+    "source_id": "S01",
+    "date": "2024-12-18",
+    "modality": "oral_small_molecule",
+    "target": "GLP-1",
+    "territory": "global_with_China_option",
+    "upfront_usdm": 112,
+    "indication_at_signing": "weight_management"
+  },
+  {
+    "case_id": "yp05002",
+    "source_id": "S02",
+    "outcome_source_id": "S17",
+    "date": "2025-12-09",
+    "modality": "oral_small_molecule",
+    "target": "GLP-1",
+    "territory": "worldwide",
+    "upfront_usdm": 150,
+    "indication_at_signing": "weight_management"
+  },
+  {
+    "case_id": "ubt251",
+    "source_id": "S03",
+    "date": "2025-03-24",
+    "modality": "injectable_triple_agonist_peptide",
+    "target": "GLP-1/GIP/glucagon",
+    "territory": "worldwide_ex_Greater_China",
+    "upfront_usdm": 200,
+    "indication_at_signing": "weight_management"
+  },
+  {
+    "case_id": "hs20094",
+    "source_id": "S15",
+    "outcome_source_id": "S16",
+    "date": "2025-06-02",
+    "modality": "injectable_dual_agonist_peptide",
+    "target": "GLP-1/GIP",
+    "territory": "worldwide_ex_mainland_China_HongKong_Macau",
+    "upfront_usdm": 80,
+    "indication_at_signing": "weight_management"
+  },
+  {
+    "case_id": "syh2086",
+    "source_id": "S20",
+    "outcome_source_id": "S21",
+    "date": "2025-07-30",
+    "modality": "oral_small_molecule",
+    "target": "GLP-1",
+    "territory": "worldwide_with_China_other_program_conditions",
+    "upfront_usdm": 120,
+    "indication_at_signing": "MASH_combination"
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "label": "资产研究、参数校准与交易证据检查",
+  "valid_historical_backtests": 0,
+  "required_minimum": 3,
+  "cases": [
+    {
+      "case_id": "hs10535",
+      "label": "资产预算与实际交易对价的资格检查",
+      "announced_upfront_usdm": 112,
+      "outcome_source_id": "S01",
+      "count_as_valid_historical_backtest": false,
+      "ineligibility_reasons": [
+        "未补交割 / 首付到账原始证据与人工核验记录",
+        "结果来源没有确认付款/到账事件",
+        "实际付款金额、核验来源与原始记录不一致",
+        "实际结果核验发布日期或原句与来源不一致",
+        "输入冻结签署缺少核验者、日期或对应来源清单",
+        "参数批准状态没有人工审批记录",
+        "历史输入已重建但尚未完成事前可得性签署",
+        "现金流估值地域与实际首付款权益地域不同",
+        "团队尚未签署关键假设"
+      ],
+      "errors": {
+        "v0": {
+          "estimate_usdm": 78.10075636470347,
+          "absolute_error_usdm": null,
+          "relative_error": null,
+          "announced_upfront_in_scenario_range": null,
+          "comparison_basis": "not_comparable_region"
+        },
+        "v1": {
+          "estimate_usdm": 65.44174614125667,
+          "absolute_error_usdm": null,
+          "relative_error": null,
+          "announced_upfront_in_scenario_range": null,
+          "comparison_basis": "not_comparable_region"
+        }
+      },
+      "iteration_delta_absolute_error_usdm": null
+    },
+    {
+      "case_id": "ubt251",
+      "label": "资产预算与实际交易对价的资格检查",
+      "announced_upfront_usdm": 200,
+      "outcome_source_id": "S03",
+      "count_as_valid_historical_backtest": false,
+      "ineligibility_reasons": [
+        "未补交割 / 首付到账原始证据与人工核验记录",
+        "结果来源没有确认付款/到账事件",
+        "实际付款金额、核验来源与原始记录不一致",
+        "实际结果核验发布日期或原句与来源不一致",
+        "输入冻结签署缺少核验者、日期或对应来源清单",
+        "参数批准状态没有人工审批记录",
+        "历史输入已重建但尚未完成事前可得性签署",
+        "现金流估值地域与实际首付款权益地域不同",
+        "团队尚未签署关键假设"
+      ],
+      "errors": {
+        "v0": {
+          "estimate_usdm": 138.27113866415692,
+          "absolute_error_usdm": null,
+          "relative_error": null,
+          "announced_upfront_in_scenario_range": null,
+          "comparison_basis": "not_comparable_region"
+        },
+        "v1": {
+          "estimate_usdm": 118.96644723045259,
+          "absolute_error_usdm": null,
+          "relative_error": null,
+          "announced_upfront_in_scenario_range": null,
+          "comparison_basis": "not_comparable_region"
+        }
+      },
+      "iteration_delta_absolute_error_usdm": null
+    },
+    {
+      "case_id": "yp05002",
+      "label": "资产预算与实际交易对价的资格检查",
+      "announced_upfront_usdm": 150,
+      "outcome_source_id": "S17",
+      "count_as_valid_historical_backtest": false,
+      "ineligibility_reasons": [
+        "未补交割 / 首付到账原始证据与人工核验记录",
+        "输入冻结签署缺少核验者、日期或对应来源清单",
+        "参数批准状态没有人工审批记录",
+        "历史输入已重建但尚未完成事前可得性签署",
+        "现金流估值地域与实际首付款权益地域不同",
+        "团队尚未签署关键假设"
+      ],
+      "errors": {
+        "v0": {
+          "estimate_usdm": 138.27113866415692,
+          "absolute_error_usdm": null,
+          "relative_error": null,
+          "announced_upfront_in_scenario_range": null,
+          "comparison_basis": "not_comparable_region"
+        },
+        "v1": {
+          "estimate_usdm": 118.96644723045259,
+          "absolute_error_usdm": null,
+          "relative_error": null,
+          "announced_upfront_in_scenario_range": null,
+          "comparison_basis": "not_comparable_region"
+        }
+      },
+      "iteration_delta_absolute_error_usdm": null
+    }
+  ],
+  "sales_holdout_cases": 3,
+  "licensing_holdout_cases": 1,
+  "asset_license_price_replay_cases": 3,
+  "asset_price_replay_data_metric_checks": 3,
+  "asset_price_replay_team_review": "pending",
+  "calibration_metrics": {
+    "sales": {
+      "v0_last_observation": 0.16656429500055123,
+      "v1_linear_trend": 0.08904560574987531
+    },
+    "licensing": {
+      "v0_last_deal": {
+        "estimate_usdm": 112,
+        "absolute_error_usdm": 38,
+        "relative_error": 0.25333333333333335
+      },
+      "v1_dated_log_trend": {
+        "estimate_usdm": 127.07208803511041,
+        "absolute_error_usdm": 22.92791196488959,
+        "relative_error": 0.15285274643259725
+      }
+    }
+  }
+}

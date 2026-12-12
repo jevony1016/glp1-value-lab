@@ -1,0 +1,14 @@
+{
+  "id": "S06",
+  "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-first-quarter-2024-financial-results-and-raises",
+  "published_on": "2024-04-30",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2024 Q1",
+  "facts": {
+    "zepbound_us_sales_usdm": 517.4,
+    "mounjaro_global_sales_usdm": 1806.5,
+    "trulicity_global_sales_usdm": 1456.3
+  },
+  "limitations": "Product table: current-quarter revenue. Zepbound US sales; Mounjaro/Trulicity global. Do not sum as obesity market size.",
+  "locator": "Q12024 product revenue table, Zepbound/Mounjaro/Trulicity rows"
+}

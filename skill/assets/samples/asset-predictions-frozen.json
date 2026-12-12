@@ -1,0 +1,116 @@
+[
+  {
+    "case_id": "hs10535",
+    "asset": "HS10535",
+    "contract_rights": "global_with_China_option",
+    "target_modality": "oral_small_molecule",
+    "target_indication": "weight_management",
+    "target_date": "2024-12-18",
+    "information_cutoff": "2024-12-17",
+    "forecast": {
+      "training_ids": [
+        "owl833"
+      ],
+      "training_source_ids": [
+        "S04"
+      ],
+      "training_n": 1,
+      "training_latest_date": "2018-09-27",
+      "training_hash": "f84d0053353d2267c15e894995a19735f5d5dbd73b6e0b486cb86bfd397a276e",
+      "target_date": "2024-12-18",
+      "metric": "single_asset_license_gross_upfront",
+      "currency": "USD",
+      "unit": "million",
+      "baseline_usdm": 50,
+      "prediction_usdm": 50,
+      "annual_log_slope": 0.0,
+      "model": "last_comparable_sparse_window",
+      "research_range_usdm": [
+        32.5,
+        70.0
+      ],
+      "range_definition": "固定研究范围系数0.65–1.40，非置信区间/合同全价值"
+    },
+    "prediction_hash": "addad500c89b91629110cac38c547a558a070ade8530b83b22350fc95cfdfc51",
+    "scope": "该单资产全球许可首付（税前名义美元）；非完整合同现值或资产rNPV",
+    "protocol_status": "historical_replay_rules_defined_2026_not_prospective_blind"
+  },
+  {
+    "case_id": "syh2086",
+    "asset": "SYH2086",
+    "contract_rights": "worldwide_with_China_other_program_conditions",
+    "target_modality": "oral_small_molecule",
+    "target_indication": "MASH_combination",
+    "target_date": "2025-07-30",
+    "information_cutoff": "2025-07-29",
+    "forecast": {
+      "training_ids": [
+        "owl833",
+        "hs10535"
+      ],
+      "training_source_ids": [
+        "S04",
+        "S01"
+      ],
+      "training_n": 2,
+      "training_latest_date": "2024-12-18",
+      "training_hash": "5783e2e3527559cc7f8e9f52c4935d26364efc01ddf61778bc564c8690e1e619",
+      "target_date": "2025-07-30",
+      "metric": "single_asset_license_gross_upfront",
+      "currency": "USD",
+      "unit": "million",
+      "baseline_usdm": 112,
+      "prediction_usdm": 121.26044194475222,
+      "annual_log_slope": 0.1295361961336424,
+      "model": "dated_log_trend",
+      "research_range_usdm": [
+        78.81928726408894,
+        169.7646187226531
+      ],
+      "range_definition": "固定研究范围系数0.65–1.40，非置信区间/合同全价值"
+    },
+    "prediction_hash": "487b3174fdd81a8acdd589dd257b0e22b5d696d9d9130452f07c0edfb4c07151",
+    "scope": "该单资产全球许可首付（税前名义美元）；非完整合同现值或资产rNPV",
+    "protocol_status": "historical_replay_rules_defined_2026_not_prospective_blind"
+  },
+  {
+    "case_id": "yp05002",
+    "asset": "YP05002",
+    "contract_rights": "worldwide",
+    "target_modality": "oral_small_molecule",
+    "target_indication": "weight_management",
+    "target_date": "2025-12-09",
+    "information_cutoff": "2025-12-08",
+    "forecast": {
+      "training_ids": [
+        "owl833",
+        "hs10535",
+        "syh2086"
+      ],
+      "training_source_ids": [
+        "S04",
+        "S01",
+        "S20"
+      ],
+      "training_n": 3,
+      "training_latest_date": "2025-07-30",
+      "training_hash": "bb885cded5f40dd321611f503940d897510e1a74148be1fd706a3e5b81e680db",
+      "target_date": "2025-12-09",
+      "metric": "single_asset_license_gross_upfront",
+      "currency": "USD",
+      "unit": "million",
+      "baseline_usdm": 120,
+      "prediction_usdm": 126.30408867131825,
+      "annual_log_slope": 0.12862980258142653,
+      "model": "dated_log_trend",
+      "research_range_usdm": [
+        82.09765763635687,
+        176.82572413984553
+      ],
+      "range_definition": "固定研究范围系数0.65–1.40，非置信区间/合同全价值"
+    },
+    "prediction_hash": "facccd63120198b61d36719fbfce10a0352dfd36af95cee471284a16e262eba2",
+    "scope": "该单资产全球许可首付（税前名义美元）；非完整合同现值或资产rNPV",
+    "protocol_status": "historical_replay_rules_defined_2026_not_prospective_blind"
+  }
+]

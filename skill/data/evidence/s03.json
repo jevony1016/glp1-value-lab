@@ -1,0 +1,21 @@
+{
+  "id": "S03",
+  "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915958",
+  "published_on": "2025-03-24",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025-03 agreement announcement",
+  "facts": {
+    "asset": "UBT251",
+    "stage_at_announcement": "China Phase 1b completed; China Phase 2 recently initiated; overseas stage requires confirmation",
+    "modality": "long-acting injectable synthetic peptide GLP-1/GIP/glucagon triple agonist",
+    "upfront_usdm": 200,
+    "milestones_cap_usdm": 1800,
+    "royalty_rate": null,
+    "territory": "worldwide_ex_Greater_China",
+    "unit": "USD million",
+    "completion": "subject to regulatory clearance and customary closing conditions"
+  },
+  "limitations": "Do not equate China Phase 2 with overseas Phase 2 entry. A small Phase 1b result is not a directly comparable head-to-head efficacy estimate. Greater China retained.",
+  "locator": "License agreement financial paragraph and Phase1b/ChinaPhase2 paragraphs",
+  "quote": "United Biotechnology is eligible to receive an upfront payment of 200 million US dollars and potential milestone payments of up to 1.8 billion dollars."
+}

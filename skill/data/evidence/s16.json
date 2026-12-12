@@ -1,0 +1,15 @@
+{
+  "id": "S16",
+  "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-third-quarter-2025-financial-and-operating",
+  "published_on": "2025-10-28",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025 Q3",
+  "facts": {
+    "hs20094_upfront_paid_usdm": 80,
+    "asset": "HS-20094",
+    "event_type": "upfront_paid"
+  },
+  "limitations": "Acquired IPR&D paragraph confirms80million up-front payment in connection with Hansoh license. Outcome evidence only, not pre-June2025 forecasting input.",
+  "locator": "Acquired IPR&D expense Q32025 narrative",
+  "quote": "Acquired IPR&D expenses for the third quarter of 2025 included an $80 million up-front payment in connection with the Company’s license agreement with Hansoh Pharmaceuticals Group Company Limited."
+}

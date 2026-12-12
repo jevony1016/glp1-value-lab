@@ -1,0 +1,21 @@
+{
+  "id": "S01",
+  "url": "https://www.merck.com/news/merck-enters-into-exclusive-global-license-agreement-with-hansoh-pharma-for-investigational-oral-glp-1-receptor-agonist/",
+  "published_on": "2024-12-18",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2024-12 agreement announcement",
+  "facts": {
+    "asset": "HS-10535",
+    "stage_at_announcement": "preclinical",
+    "modality": "oral small-molecule GLP-1 receptor agonist",
+    "upfront_usdm": 112,
+    "milestones_cap_usdm": 1900,
+    "royalty_rate": null,
+    "territory": "global_with_China_option",
+    "unit": "USD million",
+    "completion": "announcement says will receive; not independent cash-receipt evidence"
+  },
+  "limitations": "China co-promotion / sole commercialization option subject to conditions; individual milestones and royalty rates not disclosed. Not a GLP-1-specific success-rate or peak-sales source.",
+  "locator": "Agreement financial paragraph",
+  "quote": "Hansoh Pharma will receive an upfront payment of $112 million and is eligible to receive up to $1.9 billion in milestone payments."
+}

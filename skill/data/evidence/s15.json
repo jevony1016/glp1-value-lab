@@ -1,0 +1,19 @@
+{
+  "id": "S15",
+  "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-expands-clinical-stage-obesity-portfolio-strategic",
+  "published_on": "2025-06-02",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025-06 agreement",
+  "facts": {
+    "asset": "HS-20094",
+    "upfront_usdm": 80,
+    "milestones_cap_usdm": 1930,
+    "modality": "injectable GLP-1/GIP dual agonist",
+    "stage_at_announcement": "China Phase3 obesity; Phase2b diabetes",
+    "territory": "worldwide_ex_mainland_China_HongKong_Macau",
+    "royalty_disclosure": "low double digits"
+  },
+  "limitations": "Do not drop Taiwan automatically: announcement excludes mainland China, Hong Kong and Macau. Not homogeneous with oral small molecules; closing subject to conditions.",
+  "locator": "Under the terms paragraph and territory paragraph",
+  "quote": "Regeneron will make an upfront payment to Hansoh of $80 million ... outside of the Chinese Mainland, Hong Kong and Macau."
+}

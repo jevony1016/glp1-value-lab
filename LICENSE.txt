@@ -1,0 +1,22 @@
+GLP-1 Value Lab 非商业使用许可 / Non-Commercial Use License
+版本1.0，2026年11月15日
+Copyright (c) 2026 JevonY1016 and contributing authors. All rights reserved except as granted below.
+
+一、许可范围
+对本项目原创代码、指令、模板及原创文字，权利人许可个人和教育机构用于学习、教学、学术研究、非商业评价及同伴验证；允许在上述非商业范围内复制、运行、修改并分享，须保留本许可、作者署名及原始来源。研究结果和改编版本须准确说明数据依据、估计条件和验证状态。
+
+二、非授权不可商用
+未经权利人事先书面授权，不得将本项目或其主要部分用于商业目的，包括但不限于出售/许可收费、付费培训或课程、商业咨询/估值服务、商业软件或SaaS、收费内容、企业营利性产品或服务、广告变现，以及作为商业模型/Agent产品或训练资产。内部商业决策、企业经营活动中的持续使用亦需书面授权。
+学术机构非商业教学和研究使用不因机构身份自动构成商用；以营利项目、收费服务或商业客户交付为目的时须另行授权。商业许可申请可通过GitHub https://github.com/jevony1016 联系权利人，不在许可中列个人电话或邮箱。
+
+三、分享和修改
+不得移除本许可、来源或必要的估计条件；不得把非商业许可改称MIT/Apache或无条件开源。分享修改版时标明修改及原作者；不得暗示原作者、学校、数据来源机构或任何公司认可该结论。不得用本许可授权范围以外的内容冒充权利人作品。
+
+四、第三方与数据
+公开事实、所引论文/公告及其原始著作权仍属于相应来源方；本许可不覆盖第三方完整文件、数据终端、字体、商标或他人权利。项目只提供必要事实摘录与引用；不授予访问内部/未授权资源、绕过软件/网络政策或发布个人资料的权利。
+
+五、结论与责任
+本项目用于研究与分析支持，按现有状态提供，不保证估值、医疗、法律、税务或投资适用性。使用者负责核实资料、参数、权利范围和适用法规，并对实际决策承担责任。除适用法律另有规定外，权利人不对使用造成的损失负责。
+
+English summary (the Chinese provisions above govern where interpretation differs):
+Permission is granted to use, copy, run, modify and share the original code, prompts, templates and text for learning, education, academic research and non-commercial peer evaluation, provided attribution, this license and source references are retained. No commercial use is permitted without prior written authorization. Commercial use includes sale, paid licensing/training/consulting, SaaS or commercial products/services, commercial model/agent development or training, and sustained use in for-profit business decision-making. Third-party rights are not licensed. No warranty is provided; users are responsible for verification and decisions. This is a custom source-available, non-commercial license, not an OSI-approved open-source license.

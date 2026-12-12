@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+out/
+*.vbs
+rebuild_*.py
+add_asset_*.py
+bind_payment_*.py
+integrate_*.py
+update_source_*.py
+build_collaboration.py
+prefill_workbook.py
+*.log
+.DS_Store
+Thumbs.db
+# Local class collaboration and original private records must never be committed.
+*学生名录*
+*逐字稿*
+*会议结论*
+*成员核验*

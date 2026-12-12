@@ -1,0 +1,22 @@
+{
+  "id": "S19",
+  "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+  "published_on": "2026-02-24",
+  "retrieved_at": "2026-11-15",
+  "report_period": "FY2025, December2024 agreement / February2025 payment",
+  "facts": {
+    "asset": "HS-10535",
+    "closed": "2024-12",
+    "paid": "2025-02",
+    "upfront_usdm": 112,
+    "development_milestones_cap_usdm": 115,
+    "regulatory_milestones_cap_usdm": 315,
+    "sales_milestones_cap_usdm": 1470,
+    "royalties": "high-single-digit to low-double-digit",
+    "territory_detail": "global; mainlandChina/HongKong/Macau options subject to conditions",
+    "event_type": "license_closed_and_paid"
+  },
+  "quote": "Merck closed an exclusive global license to develop, manufacture and commercialize MK-4082 (HS-10535). Merck recorded a charge of $112 million ... for the upfront payment, which was made in February 2025.",
+  "locator": "Acquisitions, Divestitures, Research Collaborations and License Agreements; HS-10535 paragraph",
+  "limitations": "Completion/payment evidence is subsequent; do not use the 2026 detailed milestone/royalty disclosures in a 2024 forecast."
+}

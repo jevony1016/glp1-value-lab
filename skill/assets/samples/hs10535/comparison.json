@@ -1,0 +1,35 @@
+{
+  "case_id": "hs10535",
+  "label": "资产预算与实际交易对价的资格检查",
+  "announced_upfront_usdm": 112,
+  "outcome_source_id": "S01",
+  "count_as_valid_historical_backtest": false,
+  "ineligibility_reasons": [
+    "未补交割 / 首付到账原始证据与人工核验记录",
+    "结果来源没有确认付款/到账事件",
+    "实际付款金额、核验来源与原始记录不一致",
+    "实际结果核验发布日期或原句与来源不一致",
+    "输入冻结签署缺少核验者、日期或对应来源清单",
+    "参数批准状态没有人工审批记录",
+    "历史输入已重建但尚未完成事前可得性签署",
+    "现金流估值地域与实际首付款权益地域不同",
+    "团队尚未签署关键假设"
+  ],
+  "errors": {
+    "v0": {
+      "estimate_usdm": 78.10075636470347,
+      "absolute_error_usdm": null,
+      "relative_error": null,
+      "announced_upfront_in_scenario_range": null,
+      "comparison_basis": "not_comparable_region"
+    },
+    "v1": {
+      "estimate_usdm": 65.44174614125667,
+      "absolute_error_usdm": null,
+      "relative_error": null,
+      "announced_upfront_in_scenario_range": null,
+      "comparison_basis": "not_comparable_region"
+    }
+  },
+  "iteration_delta_absolute_error_usdm": null
+}

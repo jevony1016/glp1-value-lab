@@ -1,0 +1,13 @@
+{
+  "id": "S05",
+  "url": "https://www.merck.com/news/merck-announces-fourth-quarter-and-full-year-2024-financial-results/",
+  "published_on": "2025-02-04",
+  "retrieved_at": "2026-11-15",
+  "report_period": "FY2024 / Q4 2024",
+  "facts": {
+    "licensing_execution": "Q4 2024 includes charges related to execution of licensing agreements with LaNova and Hansoh",
+    "standalone_Hansoh_cash_receipt_usdm": null
+  },
+  "locator": "Financial product table / historical record / quoted announcement paragraph; facts field specifies extracted values",
+  "limitations": "Supports execution / accounting recognition, but extracted passage does not separately confirm HS-10535 cash receipt. Outcome check only; never input to pre-December-2024 forecast."
+}

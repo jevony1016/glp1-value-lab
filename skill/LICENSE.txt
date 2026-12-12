@@ -1,0 +1,13 @@
+GLP-1 Value Lab 非商业使用许可 / Non-Commercial Use License
+版本1.0，2026年11月15日
+Copyright (c) 2026 JevonY1016 and contributing authors.
+
+允许个人与教育机构为学习、教学、学术研究和非商业同伴验证使用、运行、复制、修改和分享本项目原创代码、指令、模板及文字，须保留许可、作者与来源，并如实说明估计条件和验证状态。
+
+未经权利人事先书面授权，不得商用，包括出售、收费许可、付费培训、商业咨询/估值交付、SaaS、商业软件/服务、广告变现、商业模型/Agent开发或训练，以及企业营利经营中的持续使用。商业授权联系：https://github.com/jevony1016 。
+
+修改和分享不得删除本许可、原作者和必要来源，不得更改为MIT/Apache或无条件开源，不得暗示作者/学校/来源机构/公司认可结论。第三方公告、论文、数据、字体和商标权利不由本许可转授，不授权访问内部资源、绕过软件/网络限制或发布个人资料。
+
+项目按现有状态提供，无估值、医疗、法律、税务或投资适用性保证；使用者负责核实资料、参数、权利与实际决策。完整版许可见项目根目录LICENSE.txt；中文条款优先。
+
+English: Non-commercial learning, teaching, academic research and peer evaluation use is permitted with attribution, this license and sources retained. Prior written authorization is required for any commercial use, including paid products, consulting/training, SaaS, commercial agent/model development or training, and sustained for-profit business use. No third-party rights are granted. No warranty; users verify data and decisions. This is a custom source-available non-commercial license, not an OSI-approved open-source license.

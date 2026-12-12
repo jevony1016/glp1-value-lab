@@ -1,0 +1,42 @@
+{
+  "id": "S12",
+  "url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf",
+  "published_on": "2021-02-01",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2011–2020 development transitions",
+  "facts": {
+    "all_indications_probabilities": [
+      0.52,
+      0.289,
+      0.578,
+      0.906
+    ],
+    "endocrine_probabilities": [
+      0.433,
+      0.266,
+      0.662,
+      0.863
+    ],
+    "endocrine_n": [
+      319,
+      293,
+      151,
+      124
+    ],
+    "metabolic_probabilities": [
+      0.618,
+      0.45,
+      0.636,
+      0.875
+    ],
+    "metabolic_n": [
+      136,
+      149,
+      66,
+      48
+    ]
+  },
+  "limitations": "Published PDF page 7, Figure 2, raw text row ordering checked. Disease-area priors are not GLP-1-specific success probabilities.",
+  "locator": "PDF publishedpage7 Figure2: All indications, Endocrine, Metabolic rows",
+  "quote": "Endocrine: 319/43.3%; 293/26.6%; 151/66.2%; 124/86.3%."
+}

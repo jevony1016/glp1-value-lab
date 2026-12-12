@@ -1,0 +1,18 @@
+{
+  "id": "S23",
+  "url": "https://doc.irasia.com/listco/hk/unitedlab/announcement/a250620.pdf",
+  "published_on": "2025-06-20",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025-06 payment announcement",
+  "facts": {
+    "asset": "UBT251",
+    "net_cash_received_usdm": 180,
+    "gross_upfront_usdm": 200,
+    "received_on": "2025-06-20",
+    "tax_basis": "Danish withholding tax deducted",
+    "event_type": "upfront_received"
+  },
+  "quote": "On 20 June 2025, United Biotechnology received the upfront payment of US$180 million (after deduction of Danish withholding tax) from Novo Nordisk.",
+  "locator": "Company announcement, sole page, Board payment paragraph",
+  "limitations": "200 is gross agreed payment,180 is net receipt; do not compare gross prediction to net receipt without tax bridge. Injectable triple agonist not in oral market-model test set."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "S08",
+  "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-q3-2024-financial-results-highlighted-strong",
+  "published_on": "2024-10-30",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2024 Q3",
+  "facts": {
+    "zepbound_us_sales_usdm": 1257.8,
+    "mounjaro_global_sales_usdm": 3112.7,
+    "trulicity_global_sales_usdm": 1301.4,
+    "zepbound_us_ytd_sales_usdm": 3018.4
+  },
+  "limitations": "Product table and stated volume growth; not head-to-head evidence of clinical superiority.",
+  "locator": "Q32024 product revenue table, current quarter/YTD columns"
+}

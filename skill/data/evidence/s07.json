@@ -1,0 +1,14 @@
+{
+  "id": "S07",
+  "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-q2-2024-financial-results-raises-full-year-revenue",
+  "published_on": "2024-08-08",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2024 Q2",
+  "facts": {
+    "zepbound_us_sales_usdm": 1243.2,
+    "mounjaro_global_sales_usdm": 3090.8,
+    "trulicity_global_sales_usdm": 1245.6
+  },
+  "limitations": "Product table. Zepbound includes supply/channel effects; not a smooth untreated natural adoption curve.",
+  "locator": "Q22024 product revenue table, current-quarter rather than YTD columns"
+}

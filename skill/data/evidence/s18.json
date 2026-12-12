@@ -1,0 +1,14 @@
+{
+  "id": "S18",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+  "published_on": "2026-10-07",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2024 global adults/children",
+  "facts": {
+    "global_adult_obesity_million": 940,
+    "global_obesity_all_ages_million": 1100
+  },
+  "limitations": "Latest2026 page; only current background, not input into historical2024/2025 valuations. Age groups differ.",
+  "locator": "WHO7Oct2026 Key facts, 2024 estimates",
+  "quote": "In 2024 ... 940 million were living with obesity (16% of all adults)."
+}

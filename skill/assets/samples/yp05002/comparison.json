@@ -1,0 +1,32 @@
+{
+  "case_id": "yp05002",
+  "label": "资产预算与实际交易对价的资格检查",
+  "announced_upfront_usdm": 150,
+  "outcome_source_id": "S17",
+  "count_as_valid_historical_backtest": false,
+  "ineligibility_reasons": [
+    "未补交割 / 首付到账原始证据与人工核验记录",
+    "输入冻结签署缺少核验者、日期或对应来源清单",
+    "参数批准状态没有人工审批记录",
+    "历史输入已重建但尚未完成事前可得性签署",
+    "现金流估值地域与实际首付款权益地域不同",
+    "团队尚未签署关键假设"
+  ],
+  "errors": {
+    "v0": {
+      "estimate_usdm": 138.27113866415692,
+      "absolute_error_usdm": null,
+      "relative_error": null,
+      "announced_upfront_in_scenario_range": null,
+      "comparison_basis": "not_comparable_region"
+    },
+    "v1": {
+      "estimate_usdm": 118.96644723045259,
+      "absolute_error_usdm": null,
+      "relative_error": null,
+      "announced_upfront_in_scenario_range": null,
+      "comparison_basis": "not_comparable_region"
+    }
+  },
+  "iteration_delta_absolute_error_usdm": null
+}

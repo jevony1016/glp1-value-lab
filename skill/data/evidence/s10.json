@@ -1,0 +1,16 @@
+{
+  "id": "S10",
+  "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-launches-additional-zepbound-vial-doses-and-offers-new",
+  "published_on": "2025-02-25",
+  "retrieved_at": "2026-11-15",
+  "report_period": "2025-02 US direct self-pay offer",
+  "facts": {
+    "monthly_2_5mg_usd": 349,
+    "monthly_5mg_usd": 499,
+    "monthly_7_5mg_10mg_program_usd": 499,
+    "refill_condition_days": 45
+  },
+  "limitations": "Self-pay offer, not manufacturer realized net price or a global price. Dosage/pricing describes public economics only, not medical advice.",
+  "locator": "Self-pay affordability bullet list dated25Feb2025",
+  "quote": "Lowering the price of the 5 mg dose to $499 per month."
+}

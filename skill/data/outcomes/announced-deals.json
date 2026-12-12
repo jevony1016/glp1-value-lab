@@ -1,0 +1,53 @@
+[
+  {
+    "case_id": "hs10535",
+    "upfront_usdm": 112,
+    "currency": "USD",
+    "unit": "million",
+    "value_scope": "single_asset_license_upfront",
+    "territory": "global_with_China_option",
+    "source_id": "S01",
+    "outcome_followup_source_id": "S05",
+    "completion_status": "accounting_execution_seen_cash_receipt_unverified",
+    "milestones_cap_usdm": 1900,
+    "royalty_rate": null,
+    "label": "约定首付；后续合并会计记录不单独证明到账",
+    "transaction_date": "2024-12-18"
+  },
+  {
+    "case_id": "yp05002",
+    "upfront_usdm": 150,
+    "currency": "USD",
+    "unit": "million",
+    "value_scope": "single_asset_license_upfront",
+    "territory": "worldwide",
+    "source_id": "S17",
+    "announcement_source_id": "S02",
+    "completion_status": "completed_primary_evidence",
+    "completion_evidence": {
+      "source_id": "S17",
+      "published_on": "2026-02-03",
+      "amount_usdm": 150,
+      "quote": "YaoPharma received an upfront payment of $150 million and is eligible to receive milestone payments ... up to $1.935 billion.",
+      "verified_by": null
+    },
+    "milestones_cap_usdm": 1935,
+    "royalty_rate": null,
+    "label": "辉瑞2025年财报公告确认药友收到150百万美元；待小组复核签署",
+    "transaction_date": "2025-12-09"
+  },
+  {
+    "case_id": "ubt251",
+    "upfront_usdm": 200,
+    "currency": "USD",
+    "unit": "million",
+    "value_scope": "single_asset_license_upfront",
+    "territory": "worldwide_ex_Greater_China",
+    "source_id": "S03",
+    "completion_status": "announced_conditional_closing_unverified",
+    "milestones_cap_usdm": 1800,
+    "royalty_rate": null,
+    "label": "公告首付，除大中华区；后续预扣税与实际到账需原始证据",
+    "transaction_date": "2025-03-24"
+  }
+]
